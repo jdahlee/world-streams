@@ -22,6 +22,7 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <div className="h-10 bg-black w-full text-white">Home bar</div>
         {children}
       </body>
     </html>
